@@ -1,0 +1,148 @@
+/* pages/ResultsPage.css */
+
+.winner-banner {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: linear-gradient(135deg, #fef3c7, #fffbeb);
+  border: 2px solid #fbbf24;
+  border-radius: var(--radius);
+  padding: 20px 28px;
+  margin-bottom: 28px;
+}
+
+.winner-crown { font-size: 40px; }
+
+.winner-label {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .8px;
+  color: #92400e;
+  margin-bottom: 4px;
+}
+
+.winner-name {
+  font-size: 20px;
+  font-weight: 800;
+  color: #78350f;
+}
+
+.winner-party {
+  font-size: 13px;
+  color: #a16207;
+  margin-top: 2px;
+}
+
+.winner-votes {
+  margin-left: auto;
+  font-size: 28px;
+  font-weight: 800;
+  color: #92400e;
+}
+
+/* ── Chart card ──────────────────────────────────────────────────────────── */
+.chart-card {
+  background: white;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  padding: 28px 20px 20px;
+  margin-bottom: 28px;
+  box-shadow: var(--shadow-sm);
+}
+
+/* ── Results table ───────────────────────────────────────────────────────── */
+.results-table-card {
+  background: white;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.results-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.results-table th {
+  background: #f8fafc;
+  padding: 13px 16px;
+  text-align: left;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .6px;
+  color: var(--text-muted);
+  border-bottom: 1px solid var(--border);
+}
+
+.results-table td {
+  padding: 14px 16px;
+  border-bottom: 1px solid #f1f5f9;
+  vertical-align: middle;
+}
+
+.results-table tr:last-child td { border-bottom: none; }
+
+.results-table .leading-row td { background: #fefce8; }
+
+.rank-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  color: white;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.candidate-cell { display: flex; align-items: center; gap: 10px; }
+.cand-symbol    { font-size: 24px; }
+.cand-name      { font-weight: 600; color: var(--text); }
+
+.lead-tag {
+  background: #fef3c7;
+  color: #92400e;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 10px;
+  text-transform: uppercase;
+  letter-spacing: .5px;
+}
+
+.party-cell  { color: var(--text-muted); font-size: 13px; }
+.votes-cell  { font-weight: 700; font-size: 16px; color: var(--text); }
+
+.share-cell { min-width: 140px; }
+
+.share-bar-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.share-bar-fill {
+  height: 8px;
+  border-radius: 4px;
+  flex: 1;
+  min-width: 4px;
+  transition: width .4s ease;
+}
+
+.share-pct {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-muted);
+  min-width: 36px;
+  text-align: right;
+}
+
+@media (max-width: 600px) {
+  .party-cell, .share-cell { display: none; }
+  .winner-votes { font-size: 20px; }
+}

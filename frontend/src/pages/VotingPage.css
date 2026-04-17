@@ -1,0 +1,101 @@
+/* pages/VotingPage.css */
+
+.candidate-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.candidate-card {
+  background: var(--surface);
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+  padding: 30px 20px;
+  text-align: center;
+  cursor: pointer;
+  transition: transform .2s, box-shadow .2s, border-color .2s;
+  position: relative;
+  box-shadow: var(--shadow-sm);
+}
+
+.candidate-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: #a5b4fc;
+}
+
+.candidate-card.selected {
+  border-color: var(--primary);
+  background: var(--primary-light);
+  box-shadow: 0 0 0 4px rgba(79,70,229,.15), var(--shadow-md);
+  transform: translateY(-4px);
+}
+
+.candidate-symbol {
+  font-size: 52px;
+  margin-bottom: 14px;
+  line-height: 1;
+}
+
+.candidate-name {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text);
+  margin: 0 0 6px;
+}
+
+.candidate-party {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin: 0;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: .5px;
+}
+
+.selected-badge {
+  display: inline-block;
+  margin-top: 14px;
+  background: var(--primary);
+  color: white;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 20px;
+  letter-spacing: .5px;
+}
+
+/* ── Confirm bar ─────────────────────────────────────────────────────────── */
+.vote-confirm-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: white;
+  border-top: 2px solid var(--primary);
+  padding: 16px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 -4px 20px rgba(0,0,0,.12);
+  z-index: 50;
+}
+
+.vote-confirm-bar p {
+  margin: 0;
+  font-size: 15px;
+  color: var(--text);
+}
+
+@media (max-width: 600px) {
+  .vote-confirm-bar {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+  .candidate-grid {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 14px;
+  }
+}
